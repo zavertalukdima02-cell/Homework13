@@ -17,7 +17,7 @@ public class Product {
 
     @Override
     public String toString(){
-        return "Товар [артикул = " + id + ", название = " + name + ", цена = " + price + ", категория = " + category + "]";
+        return " Товар [артикул = " + id + ", название = " + name + ", цена = " + price + ", категория = " + category + "]";
     }
 
     @Override
