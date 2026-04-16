@@ -12,7 +12,7 @@ public class Order {
 
     @Override
     public String toString() {
-        return "Покупатель = " + customer + "; Корзина = " + Arrays.toString(basket);
+        return " Покупатель = " + customer + "; Корзина = " + Arrays.toString(basket);
     }
 
     @Override
